@@ -141,9 +141,11 @@ build/linux/NinjaGaidenBlack
 В релизах публикуются только **программы** (без данных игры):
 
 - `NinjaGaidenBlack-windows-x64.zip` — Windows x64 (SDL3/sdl2-compat, как в 1.1.0);
+- `NinjaGaidenBlack-x86_64.AppImage` (+ `.zsync` для AppImageUpdate) — Linux x86_64;
+- `NinjaGaidenBlack-android-arm64.apk` — Android arm64 (подписан отладочным ключом);
 - `SHA256SUMS.txt` — контрольные суммы (`Get-FileHash <файл> -Algorithm SHA256`).
 
-AppImage и APK для 1.1.0 собираются по инструкциям выше. Сборка ведётся из этого дерева исходников
+Все три пакета собраны из этого дерева исходников (1.1.0 + правки форка) и лежат в релизе. Сборка ведётся из этого дерева исходников
 на диске `[RUS] Ninja Gaiden Black [Rus/Eng/RegionFREE]`; каталог `src/recomp/gen` с
 рекомпилированным кодом в репозитории не хранится — он генерируется из вашего образа диска.
 
@@ -159,3 +161,4 @@ AppImage и APK для 1.1.0 собираются по инструкциям в
 
 GPL-3.0 — см. [LICENSE](LICENSE) (лицензия оригинального проекта). Сторонние компоненты и их
 лицензии — [THIRD_PARTY.md](THIRD_PARTY.md) и каталоги `licenses` в релизах.
+
